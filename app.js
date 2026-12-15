@@ -165,7 +165,7 @@ function renderHome(){
       <button class="card-btn" data-nav="ustadz"><span><b>Ragu atau kasusnya tidak biasa?</b><span class="s">Kapan perlu bertanya ke ustadz</span></span><span class="arr" aria-hidden="true">›</span></button>
       <details class="ref"><summary><b>Apa itu fardhu kifayah?</b></summary><p>${inl(MODUL.fardhu)}</p></details>
       <p class="foot">Ringkasan praktis, bukan pengganti ustadz. Kasus yang meragukan: hubungi ustadz rujukan setempat.</p>
-      <img class="logofull logofoot" src="${LOGO_FULL}" alt="Logo Cisauk Peduli. Meraih Maslahat Untuk Pahala Akhirat." width="640" height="288">
+      <a href="#tentang" aria-label="Tentang Kami"><img class="logofull logofoot" src="${LOGO_FULL}" alt="Logo Cisauk Peduli. Meraih Maslahat Untuk Pahala Akhirat." width="640" height="288"></a>
     </section>`;
   done();
 }
@@ -278,7 +278,7 @@ function renderSetelan(){
       <div class="row" style="align-items:center"><span style="flex:1">Mode darurat<br><small style="color:var(--muted)">Huruf lebih besar, gambar dan catatan kaki disembunyikan. Teks tidak diringkas, dan catatan serta peringatan tetap tampil.</small></span><button class="ibtn" data-act="emerg" aria-pressed="${emerg}" aria-label="Mode darurat">${emerg ? "Aktif" : "Mati"}</button></div>
     </div>
     <div class="set"><h3>Rujukan dan bantuan</h3>
-      <button class="card-btn" data-nav="tentang" style="margin:0"><span><b>Tentang Fikih Praktis</b><span class="s">Apa itu aplikasi ini dan batasannya</span></span><span class="arr" aria-hidden="true">›</span></button>
+      <button class="card-btn" data-nav="tentang" style="margin:0"><span><b>Tentang Kami</b><span class="s">Cisauk Peduli dan tujuan aplikasi ini</span></span><span class="arr" aria-hidden="true">›</span></button>
       <button class="card-btn" data-nav="rujukan" style="margin:0"><span><b>Rujukan dan metodologi</b><span class="s">Landasan kitab, perbedaan pendapat, status verifikasi</span></span><span class="arr" aria-hidden="true">›</span></button>
       <button class="card-btn" data-nav="ustadz" style="margin:0"><span><b>Kapan perlu bertanya ke ustadz</b></span><span class="arr" aria-hidden="true">›</span></button>
     </div>
@@ -297,8 +297,11 @@ function renderTentang(){
   chrome("top", null);
   $("app").innerHTML = `<section class="screen">
     <a class="back" href="#setelan" style="padding-left:0">‹ Setelan</a>
-    <h1>Tentang Fikih Praktis</h1>
-    <img class="logofull" src="${LOGO_FULL}" alt="Logo Cisauk Peduli: bulan sabit hijau dan emas melingkupi kubah masjid, tiga orang, dan tangan yang menopang. Tulisan: Cisauk Peduli, Meraih Maslahat Untuk Pahala Akhirat." width="640" height="288">
+    <h1>Tentang Kami</h1>
+    <img class="logofull logobig" src="${LOGO_FULL}" alt="Logo Cisauk Peduli: bulan sabit hijau dan emas melingkupi kubah masjid, tiga orang, dan tangan yang menopang. Tulisan: Cisauk Peduli, Meraih Maslahat Untuk Pahala Akhirat." width="640" height="288">
+    <div class="set"><p><b>Cisauk Peduli</b> adalah inisiatif sosial warga Cisauk Suradita untuk masyarakat Cisauk dan sekitarnya.</p>
+      <p>Aplikasi ini gratis, sebagai bentuk kontribusi Cisauk Peduli dalam mengedukasi masyarakat tentang ahkam janaiz. Silakan dibagikan kepada siapa pun yang membutuhkan.</p></div>
+    <h2>Tentang Fikih Praktis</h2>
     <div class="set"><p>Panduan ringkas untuk membantu memahami dan menjalankan tuntunan fikih dalam situasi sehari-hari, dengan langkah praktis yang membantu pengambilan keputusan.</p>
       <p>${esc(MODUL.ref.split(/(?<=\.) /)[0])} Modul 1 membahas fikih jenazah.</p>
       <p>Ringkasan praktis ini bukan pengganti bimbingan ustadz. Kasus khusus perlu dikonsultasikan kepada ahli ilmu.</p>

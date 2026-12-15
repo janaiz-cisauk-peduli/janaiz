@@ -230,3 +230,6 @@ figcaption { font-size:.85rem; color:var(--muted); margin-top:.4rem; }
   :root:not([data-theme="light"]) .brandlogo, :root:not([data-theme="light"]) .logofull { background:#fff; border-radius:12px; padding:.4rem; }
   :root:not([data-theme="light"]) .brandlogo { padding:2px; border-radius:8px; }
 }
+
+.logofull.logobig{max-width:520px;margin:.5rem auto .25rem}
+.tagline{text-align:center;font-weight:700;color:var(--accent);margin:0 0 1rem}

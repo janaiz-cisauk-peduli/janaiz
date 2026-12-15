@@ -1,6 +1,12 @@
-<p align="center"><img src="images/logo-full.png" alt="Cisauk Peduli: Meraih Maslahat Untuk Pahala Akhirat" width="420"></p>
+<p align="center"><img src="images/logo-full.png" alt="Cisauk Peduli: Meraih Maslahat Untuk Pahala Akhirat" width="520"></p>
 
 # Fikih Praktis Janaiz
+
+**Meraih Maslahat Untuk Pahala Akhirat**
+
+## Tentang Kami
+
+**Cisauk Peduli** adalah inisiatif sosial warga Cisauk Suradita untuk masyarakat Cisauk dan sekitarnya. Aplikasi ini gratis, sebagai bentuk kontribusi Cisauk Peduli dalam mengedukasi masyarakat tentang ahkam janaiz. Silakan dibagikan kepada siapa pun yang membutuhkan.
 
 Panduan ringkas mengurus jenazah menurut fikih Syafi'i, untuk keluarga dan pengurus DKM/RT. Web app statis (PWA) yang bisa dibuka offline setelah kunjungan pertama. Tanpa akun, tanpa pelacakan.
 
